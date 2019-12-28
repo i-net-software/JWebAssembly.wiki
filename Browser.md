@@ -1,0 +1,17 @@
+# Testing in the Browser
+Today (2019) the browser does not support the needed WebAssembly features. You can [test the supported features](https://wasm-feature-detect.surma.technology/).
+
+The compiler output of JWebEngine used currently:
+* bigint
+* mutableGlobals (most important)
+* referenceTypes (most important)
+* saturatedFloatToInt
+* signExtensions
+
+## Testing with Chrome
+If you want test it with Chrome then you can enable it with some command line switches. You need to terminate all chrome instances before you start it with this flags.
+
+`"...\chrome.exe" --js-flags="--experimental-wasm-anyref --experimental-wasm-bigint --experimental-wasm-eh"`
+
+## Testing with Firefox
+For Firefox you need to install the [nightly edition](https://www.mozilla.org/de/firefox/channel/desktop/). This edition installed in its own directory and you can use it parallel with the standard edition.
