@@ -41,3 +41,31 @@ The library jwebassembly-api contains:
 * API to access the DOM.
 
 You can also write or use an alternative API. The compiler is independent of the API.
+
+## First Class (Hello World)
+Create a first class and a first method with your IDE in your project and add the annotation `@Export`. The annotation mark this method as callable from JavaScript. You can use any method name for this first method. But it name will be used in JavaScript. The class name and package unimportant.
+```java
+@Export
+public static void main() {
+    Document document = Window.document();
+    HTMLElement div = document.createElement("div");
+    Text text = document.createTextNode("Hello World, this text come from WebAssembly."); 
+    div.appendChild( text );
+    document.body().appendChild( div );
+}
+```
+
+If your browser support it then you can see the [running Hello World sample](https://i-net-software.github.io/JWebAssembly/samples/HelloWorld/HelloWorld.html). The [complete sample source code](https://github.com/i-net-software/JWebAssembly/blob/master/docs/samples/HelloWorld/HelloWorld.java) can you see in the github repository.
+
+## Compiler Output
+In the hello world sample we see that the compiler has create the files:
+
+| File      | Meaning |
+|-----------|---------|
+| HelloWorld.java     | The java source file. After compiling only needed for debugging in the browser. 
+| HelloWorld.wasm     | The WebAssembly file. |
+| HelloWorld.wasm.js  | The JavaScript API that the WebAssembly code is importing. |
+| HelloWorld.wasm.map | Optional source map file, only needed for debugging. |
+| HelloWorld.html | The main file to load the WebAssembly file. Currently it is not possible to load an assembly file directly. |
+
+## HTML template
