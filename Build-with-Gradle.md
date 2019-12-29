@@ -51,6 +51,20 @@ sourceSets {
 ```
 
 ## wasm task
-The wasm files will be build from the `wasm` task.
+The wasm files will be build from the `wasm` task. A complete list of all properties can you find in the [source code of the wasm task](https://github.com/i-net-software/JWebAssembly-Gradle/blob/master/src/de/inetsoftware/jwebassembly/gradle/WasmTask.java).
 ```gradle
+wasm {
+  //get more debug information if there are problems
+  //logging.level = LogLevel.DEBUG
+
+  //change the output format to the text format *.wat. This can be helpful to understand the problems if you see the generated code as text format.
+  //format = 'text'
+
+  //the used JWebAssembly compiler version. The default is the latest release '+'. You can set any valid gradle version string or a full dependency. We recommended the snapshot version until a stable release.
+  //compilerVersion = 0.2
+  compilerVersion = 'com.github.i-net-software:jwebassembly:master-SNAPSHOT'
+
+  // write method and parameter names into the output *.wasm file. The file will be approximate 10% larger. And it generate a source map. With a source map you can see in the debugger of the browser your source code if available.
+  debugNames = true
+}
 ```
