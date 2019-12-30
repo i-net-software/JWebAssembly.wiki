@@ -57,15 +57,36 @@ public static void main() {
 
 If your browser support it then you can see the [running Hello World sample](https://i-net-software.github.io/JWebAssembly/samples/HelloWorld/HelloWorld.html). The [complete sample source code](https://github.com/i-net-software/JWebAssembly/blob/master/docs/samples/HelloWorld/HelloWorld.java) can you see in the github repository.
 
-## Compiler Output
+## Compiler Output (Hello World)
 In the hello world sample we see that the compiler has create the files:
 
 | File      | Meaning |
 |-----------|---------|
 | HelloWorld.java     | The java source file. After compiling only needed for debugging in the browser. 
-| HelloWorld.wasm     | The WebAssembly file. |
-| HelloWorld.wasm.js  | The JavaScript API that the WebAssembly code is importing. |
-| HelloWorld.wasm.map | Optional source map file, only needed for debugging. |
+| HelloWorld.wasm     | The WebAssembly file created from compiler. |
+| HelloWorld.wasm.js  | The JavaScript API that the WebAssembly code is importing. Also created from compiler. |
+| HelloWorld.wasm.map | Optional source map file, only needed for debugging. Created if `debugNames` is true. |
 | HelloWorld.html | The main file to load the WebAssembly file. Currently it is not possible to load an assembly file directly. |
 
 ## HTML template
+To run the *.wasm file in the browser we need simple HTML page. A minimum page can look like:
+```html
+<!DOCTYPE html>
+<html>
+  <head>
+    <script src="HelloWorld.wasm.js"></script>
+  </head>
+<body>
+  <script>
+    WebAssembly.instantiateStreaming(fetch('HelloWorld.wasm'), wasmImports)
+      .then(obj => obj.instance.exports.main())
+      .catch(err => document.write(err));
+  </script>
+</body>
+</html>
+```
+In the `head` we see that the generated JavaScript is loaded. It declare the variable `wasmImports`. The name is ever the same in the generated script. Of course you can also inline the script. We load it for simplicity.
+
+Later the file `HelloWorld.wasm` is loaded asynchronously and it create an instance of an WebAssembly module. Then it call the exported method `main`. The name of the method must be the name of one exported method (annotation @Export). If you have declared a method with parameters, you can also pass parameters here.
+
+The template can contains any HTML elements or you create all via Java/WebAssembly code.
