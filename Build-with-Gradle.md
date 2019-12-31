@@ -71,5 +71,10 @@ wasm {
   //The file will be approximate 10% larger. And it generate a source map. 
   //With a source map you can see in the debugger of the browser your source code if available.
   debugNames = true
+
+  //Set an absolute or relative path between the final wasm file location and the source files location.
+  ///This is needed for debugging in the browser. It work only if debugNames = true.
+  //sourceMapBase = '../../src/main/java/'
+  //sourceMapBase = '/src/main/java/'
 }
 ```
