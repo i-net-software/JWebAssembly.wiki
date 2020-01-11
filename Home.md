@@ -1,1 +1,7 @@
-Welcome to the JWebAssembly wiki!
+# Documentation of JWebAssembly
+
+* [Getting Started with JWebAssembly](Getting-Started)
+  * [Build with Gradle](Build-with-Gradle)
+* [Current Browser Support](Browser)
+* [Support](Support)
+  * [Understand Performance](Understand-Performance)
