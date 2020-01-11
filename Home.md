@@ -5,3 +5,4 @@
 * [Current Browser Support](Browser)
 * [Support](Support)
   * [Understand Performance](Understand-Performance)
+  * [Understand the Compiler](Understand-the-Compiler)
