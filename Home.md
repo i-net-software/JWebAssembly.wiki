@@ -1,5 +1,6 @@
 # Documentation of JWebAssembly
 
+* [FAQ](FAQ)
 * [Getting Started with JWebAssembly](Getting-Started)
   * [Build with Gradle](Build-with-Gradle)
 * [Current Browser Support](Browser)
