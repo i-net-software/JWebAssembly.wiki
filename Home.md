@@ -4,7 +4,7 @@
 * [Getting Started with JWebAssembly](Getting-Started)
   * [Build with Gradle](Build-with-Gradle)
 * [Current Browser Support](Browser)
-* [Interacting with JavaScript](Interacting-with-JavaScript)
+* [Interacting with JavaScript, Annotations](Interacting-with-JavaScript)
 * [Support](Support)
   * [Understand Performance](Understand-Performance)
   * [Understand the Compiler](Understand-the-Compiler)
