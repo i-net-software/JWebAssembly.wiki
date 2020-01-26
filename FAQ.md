@@ -1,4 +1,4 @@
-Q: **Can I compile with JWebAssembly Swing or AWT applications?**  
+Q: **Can I compile with JWebAssembly Swing, AWT or Applet applications?**  
 A: No, you need to write a GUI via the DOM API from the JWebAssembly API project. In theory, anyone can write a library that implements support for Swing and / or AWT. However, but this is not recommended.
 
 
