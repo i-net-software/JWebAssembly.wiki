@@ -3,6 +3,7 @@
 * [FAQ](FAQ)
 * [Getting Started with JWebAssembly](Getting-Started)
   * [Build with Gradle](Build-with-Gradle)
+  * [Debugging / Emulator](Debugging)
 * [Current Browser Support](Browser)
 * [Interacting with JavaScript, Annotations](Interacting-with-JavaScript)
 * [Support](Support)
