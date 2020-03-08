@@ -69,7 +69,7 @@ In the hello world sample we see that the compiler has create the files:
 | HelloWorld.html | The main file to load the WebAssembly file. Currently it is not possible to load an assembly file directly. |
 
 ## HTML template
-To run the *.wasm file in the browser we need simple HTML page. A minimum page can look like:
+To run the *.wasm file in the browser we need a simple HTML page. A minimum page can look like:
 ```html
 <!DOCTYPE html>
 <html>
