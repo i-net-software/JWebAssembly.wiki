@@ -15,7 +15,7 @@ If you want test it with Chrome then you can enable it with some command line sw
 `"...\chrome.exe" --js-flags="--experimental-wasm-anyref --experimental-wasm-bigint --experimental-wasm-eh"`
 
 ### Flags
-You can also enable the needed features in your default Chrome with the [flags](chrome://flags/). Search for `WebAssembly` and then enable `Experimental WebAssembly`.
+You can also enable the needed features in your default Chrome with the flags. Open the URL chrome://flags/ in a new tab. Search for `WebAssembly` and then enable `Experimental WebAssembly`.
 
 ## Testing with Firefox
 For Firefox you need to install the [nightly edition](https://www.mozilla.org/de/firefox/channel/desktop/). This edition installed in its own directory and you can use it parallel with the standard edition.
