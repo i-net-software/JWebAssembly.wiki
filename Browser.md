@@ -9,9 +9,13 @@ The compiler output of JWebEngine used currently:
 * signExtensions
 
 ## Testing with Chrome
+### Command line
 If you want test it with Chrome then you can enable it with some command line switches. You need to terminate all chrome instances before you start it with this flags.
 
 `"...\chrome.exe" --js-flags="--experimental-wasm-anyref --experimental-wasm-bigint --experimental-wasm-eh"`
+
+### Flags
+You can also enable the needed features in your default Chrome with the [flags](chrome://flags/). Search for `WebAssembly` and then enable `Experimental WebAssembly`.
 
 ## Testing with Firefox
 For Firefox you need to install the [nightly edition](https://www.mozilla.org/de/firefox/channel/desktop/). This edition installed in its own directory and you can use it parallel with the standard edition.
