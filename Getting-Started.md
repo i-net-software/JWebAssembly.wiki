@@ -2,10 +2,10 @@
 ## Requirements
 You does not need to install or compile JWebAssembly. You use your preferred Java IDE like Eclipse, Idea or Netbeans with Gradle support. Read the documentation of your IDE how you enable Gradle support in your IDE. Maven support will follow in the future. 
 
-Create a new Project in your preferred JVM language like Java, Kotlin, Groovy, etc. In the current alpha stage only Java 8 is tested and supported.
+Create a new project with your IDE in your preferred JVM language like Java, Kotlin, Groovy, etc. In the current alpha stage only Java 8 is tested and supported.
 
 ## Add Dependency to API
-First you must add the references of the [JWebAssembly API](https://github.com/i-net-software/JWebAssembly-API) to a new Java project in your IDE.
+A special API is required to access the browser DOM and the API. To use this API, you need to add the references of the [JWebAssembly API](https://github.com/i-net-software/JWebAssembly-API) library to your Java project in your IDE. Alternatively, you can also download the library directly from the repository.
 
 Latest release: **de.inetsoftware:jwebassembly-api:+**
 
