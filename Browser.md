@@ -12,7 +12,7 @@ The compiler output of JWebEngine used currently:
 ### Command line
 If you want test it with Chrome then you can enable it with some command line switches. You need to terminate all chrome instances before you start it with this flags.
 
-`"...\chrome.exe" --js-flags="--experimental-wasm-anyref --experimental-wasm-bigint --experimental-wasm-eh"`
+`"...\chrome.exe" --js-flags="--experimental-wasm-reftypes --experimental-wasm-bigint --experimental-wasm-eh"`
 
 ### Flags
 You can also enable the needed features in your default Chrome with the flags. Open the URL chrome://flags/ in a new tab. Search for `WebAssembly` and then enable `Experimental WebAssembly`.
