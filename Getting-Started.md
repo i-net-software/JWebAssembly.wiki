@@ -14,7 +14,7 @@ Or Snapshot: **com.github.i-net-software:jwebassembly-api:master-SNAPSHOT**
 For Gradle this can look like:
 ```gradle
 repositories {
-    jcenter()
+    mavenCentral()
     maven { url 'https://jitpack.io' } // for snapshot of the API
 }
 dependencies {
