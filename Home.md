@@ -9,3 +9,4 @@
 * [Support](Support)
   * [Understand Performance](Understand-Performance)
   * [Understand the Compiler](Understand-the-Compiler)
+* [Build JWebAssembly](Build-JWebAssembly)
