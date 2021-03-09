@@ -1,7 +1,7 @@
 # Build with Gradle
 ## Load the compiler Gradle plugin
 
-Until there is a stable version of JWebAssembly we recommended the snapshot version. Declare the repository and classpath of the plugin first.
+Until there is a stable version of JWebAssembly we recommended the snapshot version of the compiler to compile your project. Declare the repository and classpath of the plugin first in your file `build.gradle`.
 
 ```gradle
 buildscript {
