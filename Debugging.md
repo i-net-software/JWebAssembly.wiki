@@ -1,7 +1,12 @@
 ## Debugging in the Browser
-If you have all compiled then you can run it in the [browser](Browser). There is also a debugger support for WebAssembly code in the browser. If you build the WASM file with [`debugNames = true`](Build-with-Gradle#wasm-task) then a source map is created. If the source map and the Java source files are accessible from the browser then you can debug through the Java code.
+If you have all compiled then you can run it in the [browser](Browser). There is also a debugger support for WebAssembly code in the browser. If you build the WASM file with [`debugNames = true`](Build-with-Gradle#wasm-task) then a source map is created. If the source map file and the Java source files are accessible from the browser then you can debug through the Java code.
 
 However, debugger support in the browser is very simple. You need first to build all, no hot code replacement and expression evaluation.
+
+## Debugging the WASM code
+Debugging the WASM code can be helpful if you are looking for a JWebAssembly compiler error. For example, if the code does not work as in Java. Or you want to see the generated native WebAssembly code.
+
+Nowadays, if you have a source map file and your Java source files are not available, the browser displays a blank page. To see the text form of the WASM code, you can remove the source map file. The flag [`debugNames = true`] (Build-with-Gradle#wasm-task) is still useful to show method and parameter names.
 
 ## Debugging in the Emulator
 Since version 0.3 of the JWebAssembly-API there is an emulator with browser support. If you want run your web application in your Java IDE then you need to add the follow command line parameter to your Java launcher:
