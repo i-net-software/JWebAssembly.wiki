@@ -84,7 +84,10 @@ To run the *.wasm file in the browser we need a simple HTML page. A minimum page
 <body>
   <script>
     WebAssembly.instantiateStreaming(fetch('HelloWorld.wasm'), wasmImports)
-      .then(obj => obj.instance.exports.main())
+      .then(obj => {
+        wasmImports.instance = obj.instance;
+        obj.instance.exports.main();
+      })
       .catch(err => document.write(err));
   </script>
 </body>
