@@ -19,7 +19,7 @@ Replace `<path>` with a real path. This can also be the path to the Gradle cache
 import de.inetsoftware.jwebassembly.emulator.JWebAssemblyEmulator;
 
 public static void main( String[] args ) {
-    JWebAssemblyEmulator.launch( "yourHtmlPage.html", () -> YourMainClass.yourMainMethod() );
+    JWebAssemblyEmulator.launchResource( "yourHtmlPage.html", () -> YourMainClass.yourMainMethod() );
 }
 ```
 
