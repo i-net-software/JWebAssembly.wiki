@@ -11,7 +11,7 @@ Nowadays, if you have a source map file and your Java source files are not avail
 ## Debugging in the Emulator
 Since version 0.3 of the JWebAssembly-API there is an emulator with browser support. If you want run your web application in your Java IDE then you need to add the follow command line parameter to your Java launcher:
 
-`-javaagent:<path>/jwebassembly-api-0.3.jar`
+`-javaagent:<path>/jwebassembly-api.jar`
 
 Replace `<path>` with a real path. This can also be the path to the Gradle cache. Then create a launcher class in your test source folder with the follow code:
 
@@ -26,3 +26,9 @@ public static void main( String[] args ) {
 This will run a browser via JavaFX. Your code will run as pure Java Code in your IDE with all debug features of your Java IDE. There is no WebAssembly invoked. With the emulator you can find logical errors in your code and the jwebassembly-api code. You can't find problems that are related to WebAssembly or the JWebAssembly self.
 
 If you use a Java version higher as Java 8 then you need to add JavaFX libraries for your platform. Suggestion for an improvement are welcome.
+
+### Emulator without stub
+
+If your program does not need a special start page and can run with an empty HTML page, then you can start it without a stub class with:
+
+`java -javaagent:<path>/jwebassembly-api.jar de.inetsoftware.jwebassembly.emulator.JWebAssemblyEmulator <classname> <methodname>`
