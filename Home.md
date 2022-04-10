@@ -4,6 +4,7 @@
 * [Getting Started with JWebAssembly](Getting-Started)
   * [Build with Gradle](Build-with-Gradle)
   * [Debugging / Emulator](Debugging)
+  * [JUnit Testing](JUnit-Testing)
 * [Current Browser Support](Browser)
 * [Interacting with JavaScript, Annotations](Interacting-with-JavaScript)
 * [Support](Support)
