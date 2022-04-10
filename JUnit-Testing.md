@@ -1,0 +1,1 @@
+If you want write JUnit tests for your browser code then you can use the [JWebAssemblyRunner](https://github.com/i-net-software/JWebAssembly-API/blob/master/test/de/inetsoftware/jwebassembly/emulator/JWebAssemblyRunner.java).
