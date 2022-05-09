@@ -52,10 +52,12 @@ sourceSets {
 
 ## wasm task
 The wasm files will be build from the `wasm` task. A complete list of all properties can you find in the [source code of the wasm task](https://github.com/i-net-software/JWebAssembly-Gradle/blob/master/src/de/inetsoftware/jwebassembly/gradle/WasmTask.java).
+It is an extension of [AbstractArchiveTask](https://docs.gradle.org/current/dsl/org.gradle.api.tasks.bundling.AbstractArchiveTask.html) and also these properties can be used.
 ```gradle
 wasm {
   //Get more debug information if there are problems.
   //logging.level = LogLevel.DEBUG
+  //logging.levelInternal = LogLevel.DEBUG
 
   //Change the output format to the text format *.wat. 
   //This can be helpful to understand the problems if you see the generated code as text format.
@@ -76,5 +78,8 @@ wasm {
   ///This is needed for debugging in the browser. It work only if debugNames = true.
   //sourceMapBase = '../../src/main/java/'
   //sourceMapBase = '/src/main/java/'
+
+  //set the destination dir
+  //destinationDir = file( 'targetDir' )
 }
 ```
