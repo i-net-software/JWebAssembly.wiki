@@ -63,7 +63,7 @@ public static void main() {
 If your browser support it then you can see the [running Hello World sample](https://i-net-software.github.io/JWebAssembly/samples/HelloWorld/HelloWorld.html). The [complete sample source code](https://github.com/i-net-software/JWebAssembly/blob/master/docs/samples/HelloWorld/HelloWorld.java) can you see in the github repository.
 
 ## Compiler Output (Hello World)
-In the hello world sample we see that the compiler has create the files:
+If you have build the hello world sample with your build system ([Build with Gradle](Build-with-Gradle)) then you see that the compiler has create the follow files:
 
 | File      | Meaning |
 |-----------|---------|
