@@ -27,7 +27,7 @@ repositories {
     maven { url 'https://jitpack.io' }
 }
 dependencies {
-    compile 'com.github.i-net-software:jwebassembly-api:master-SNAPSHOT'
+    implementation 'com.github.i-net-software:jwebassembly-api:master-SNAPSHOT'
 }
 ```
 
