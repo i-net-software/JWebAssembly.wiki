@@ -7,3 +7,5 @@ If you want communicate with other peoples over the WebAssembly technology then 
 
 ## Bugs
 If you have find a bug in the JWebAssembly self or you want a specific feature then you can open a [issue](https://github.com/i-net-software/JWebAssembly/issues). Nice will be a pull request.
+
+If you have a compiler problem then enable the debug flag and post ever the debug output of the compiler.
