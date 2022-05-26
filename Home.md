@@ -3,6 +3,7 @@
 * [FAQ](FAQ)
 * [Getting Started with JWebAssembly](Getting-Started)
   * [Build with Gradle](Build-with-Gradle)
+  * [Compiler Errors](Compiler-Errors)
   * [Debugging / Emulator](Debugging)
   * [JUnit Testing](JUnit-Testing)
 * [Current Browser Support](Browser)
