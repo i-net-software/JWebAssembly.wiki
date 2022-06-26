@@ -1,4 +1,4 @@
-### Error: Native methods cannot be compiled to WebAssembly: java/lang/Foo.bar()V
+### _Error:_ Native methods cannot be compiled to WebAssembly: java/lang/Foo.bar()V
 
 JWebAssembly can only compile pure Java code into WebAssembly code. The JDK contains a lot of native code. If you want to use this native Java code, you need a library that provides a replacement for the native methods. For the browser, you can use the [jwebassembly-api](https://github.com/i-net-software/JWebAssembly-API) library. For a WAPI target, you need a different library.
 
@@ -8,14 +8,14 @@ JWebAssembly can only compile pure Java code into WebAssembly code. The JDK cont
 
 If you find a good replacement for a native method that can also help others, make a pull request [jwebassembly-api] (https://github.com/i-net-software/JWebAssembly-API).
 
-### Problem: Very small output file
+### _Problem:_ Very small output file
 
 If the WebAssembly output file (*.wasm) is very small (about 100 bytes), then the compiler did not find an [@Export annotation](Interacting-with-JavaScript). The compiler compiles only the methods marked with the @Export annotation and all the referenced Java code. The cause may be:
 
 1. adding the Java sources failed. Are there compiled Java classes?
 2. you have not added the [@Export annotation](Interacting-with-JavaScript) to one of your methods.
 
-### Problem: Understanding the debug log level output of the compiler
+### _Problem:_ Understanding the debug log level output of the compiler
 
 JWebAssembly is not a JIT like Java. It is an AOT compiler. But the compiler does not compile all Java Code. It if follow only the references starting with the [@Export annotation](Interacting-with-JavaScript). If you enable the debug log level then you can see which Java Code was compiles because of which references. The debug log level is is not to be confused with the `debugNames` flag. This can be helpful to find an option to produce a smaller output or to prevent the usage of some native code. The compiler does not know which code branches will never need at runtime. It is follow all references. It is the job of a human intelligence to find such point of optional branches that never is used.
 
