@@ -1,4 +1,4 @@
-### Error: Abstract or native method can not be used: java/lang/Foo.bar()V
+### Error: Native methods cannot be compiled to WebAssembly: java/lang/Foo.bar()V
 
 JWebAssembly can only compile pure Java code into WebAssembly code. The JDK contains a lot of native code. If you want to use this native Java code, you need a library that provides a replacement for the native methods. For the browser, you can use the [jwebassembly-api](https://github.com/i-net-software/JWebAssembly-API) library. For a WAPI target, you need a different library.
 
