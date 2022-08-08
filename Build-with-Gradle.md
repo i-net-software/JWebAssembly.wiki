@@ -81,5 +81,8 @@ wasm {
 
   //set the destination dir
   //destinationDir = file( 'targetDir' )
+
+  //ignore all referenced native methods without declared replacement in a library and replace them with a stub that throws an exception at runtime
+  //ignoreNative = true
 }
 ```
