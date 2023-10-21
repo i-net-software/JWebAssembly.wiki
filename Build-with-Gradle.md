@@ -61,7 +61,7 @@ wasm {
 
   //Change the output format to the text format *.wat. 
   //This can be helpful to understand the problems if you see the generated code as text format.
-  //format = 'text'
+  //format = 'Text'
 
   //The used JWebAssembly compiler version. The default is the latest release '+'. 
   //You can set any valid Gradle version string or a full dependency string. 
@@ -83,6 +83,6 @@ wasm {
   //destinationDir = file( 'targetDir' )
 
   //ignore all referenced native methods without declared replacement in a library and replace them with a stub that throws an exception at runtime
-  //ignoreNative = true
+  //properties[ 'IgnoreNative' ] = 'true'
 }
 ```
